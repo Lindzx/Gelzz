@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A little something for you ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#eef0c2">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. QUESTION -->
+<div class="screen active" id="s-question">
+  <div class="card">
+    <p class="eyebrow">A little quiz</p>
+    <h1>Do you know what's the day today? 🤔</h1>
+    <button class="btn" onclick="answerQ('yes')">Yes</button><button class="btn ghost" onclick="answerQ('no')">No</button>
+  </div>
+</div>
+
+<!-- 2. OPTIONS (only when she answers Yes) -->
+<div class="screen" id="s-options">
+  <div class="card">
+    <h2>Then what day is it? 😏</h2>
+    <div class="opts">
+      <button class="btn" onclick="pick('A')"><b>A</b>MY BIRTHDAY!!!</button>
+      <button class="btn" onclick="pick('B')"><b>B</b>Our 13th months together!</button>
+      <button class="btn" onclick="pick('C')"><b>C</b>Christmasss!!!</button>
+      <button class="btn" onclick="pick('D')"><b>D</b>Basta alam ko.</button>
+    </div>
+  </div>
+</div>
+
+<!-- 3. RESULT (message + photo + continue) -->
+<div class="screen" id="s-result">
+  <div class="card">
+    <h2 id="resMsg"></h2>
+    <div class="polaroid"><div class="photo" id="resPhoto"></div></div>
+    <button class="btn" onclick="show('s-gift')">Continue 🎁</button>
+  </div>
+</div>
+
+<!-- 4. 3D GIFT BOX -->
+<div class="screen" id="s-gift">
+  <h2>This is for you, love 💝</h2>
+  <div class="gift" id="gift">
+    <div class="shaker">
+      <div class="box3d">
+        <div class="body">
+          <div class="f front">
+            <button class="heart" onclick="openGift()" aria-label="Open me">
+              <svg viewBox="0 0 100 90"><path d="M50 88C20 62 3 46 3 26 3 12 14 3 27 3c10 0 18 6 23 14C55 9 63 3 73 3c13 0 24 9 24 23 0 20-17 36-47 62z" fill="#5f6f2a" stroke="#eef0c2" stroke-width="3"/></svg>
+              <span>Open me!</span>
+            </button>
+          </div>
+          <div class="f back"></div><div class="f right"></div><div class="f left"></div>
+        </div>
+        <div class="lid">
+          <div class="f front"></div><div class="f back"></div><div class="f right"></div><div class="f left"></div>
+          <div class="f top"></div>
+          <div class="bow">
+            <div class="plane"><i class="loop l"></i><i class="loop r"></i><i class="knot"></i></div>
+            <div class="plane p2"><i class="loop l"></i><i class="loop r"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="floor"></div>
+  </div>
+</div>
+
+<!-- 5. CHOICE -->
+<div class="screen" id="s-choice">
+  <div class="card">
+    <h2>Choose how you want to receive it 💌</h2>
+    <div><button class="btn" onclick="choose('voice')">Voice recording🎤</button><button class="btn" onclick="choose('letter')">The letter📃</button></div>
+  </div>
+</div>
+
+<!-- 6. LETTER -->
+<div class="screen" id="s-letter">
+  <div class="sheet">
+    <div class="side left" id="colL"></div>
+    <div class="paper">
+      <div class="letter-body" id="letterText"></div>
+      <button class="btn" onclick="discover()">Discover thingz🔎</button>
+    </div>
+    <div class="side right" id="colR"></div>
+  </div>
+  <div class="letter-actions"><button class="btn ghost" onclick="show('s-choice')">← Back</button></div>
+</div>
+
+<!-- 7. BOARD (Discover thingz) -->
+<div class="screen" id="s-board">
+  <div class="board">
+    <h2 id="bTitle1"></h2>
+    <div class="grid" id="gPhotos"></div>
+    <h2 id="bTitle2"></h2>
+    <div class="grid music" id="gMusic"></div>
+  </div>
+  <div class="letter-actions"><button class="btn ghost" onclick="show('s-letter')">← Back to the letter</button></div>
+</div>
+
+<div id="stats"></div>
+
+<!-- =====================================================================
+     ✏️ EDIT HERE — YOUR LETTER. Type or paste anything between the two
+     script lines below (quotes ' " ❤️ and new lines are all safe).
+     The paper grows taller by itself. Just never type the text  </script
+     ===================================================================== -->
+<script type="text/plain" id="letter-source">
+Happy 13th month, my love! ❤️
+
+Write your message here...
+
+Thank you for every day, every laugh,
+and every moment with you.
+
+Love always,
+Your name 😙
+</script>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -34,19 +34,19 @@ const CONFIG = {
 
   /* ✏️ #4 — FLOATING PHOTOS BESIDE THE LETTER (first half = left, second half = right)
      Default is 10. You can add or remove photos; the layout adjusts itself. */
-  LETTER_PHOTOS: ["Angas niDol", "Cute dinn", "Cute_mann", "Dayum", "First_pic", "Mehehe", "Pookie", "Pretty", "Silleh", "so finee"],
+  LETTER_PHOTOS: ["Angas niDol.jpeg", "Cute dinn.jpeg", "Cute_mann.jpeg", "Dayum.jpeg", "First_pic.jpeg", "Mehehe.jpeg", "Pookie.jpeg", "Pretty.jpeg", "Silleh.jpeg", "so finee"],
 
   /* ✏️ #5 — "Discover thingz" BOARD */
   BOARD_PHOTOS_TITLE: "My favorite pictures of you.",
-  BOARD_PHOTOS: ["Mwuahh", "Proud me honey", "Cute Smile", "Silleh smile", "Pretty smile", "Shexy"],          // 6 photos
+  BOARD_PHOTOS: ["Mwuahh.jpeg", "Proud me honey.jpeg", "Cute Smile.jpeg", "Silleh smile.jpeg", "Pretty smile.jpeg", "Shexy.jpeg"],          // 6 photos
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
-    { img: "Heaven sent", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
-    { img: "About you", desc: "About You - 1975\nWhy this song reminds me of you" },
-    { img: "Tek it", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
-    { img: "Heaven sent", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
-    { img: "Faded off", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
-    { img: "Save your tears", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
+    { img: "Heaven sent.jpg", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
+    { img: "About you.jpg", desc: "About You - 1975\nWhy this song reminds me of you" },
+    { img: "Tek it.jpg", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
+    { img: "Heaven sent.jpg", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
+    { img: "Faded off.jpg", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
+    { img: "Save your tears.jpg", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
   ]
 };

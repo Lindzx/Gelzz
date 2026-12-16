@@ -34,7 +34,7 @@ const CONFIG = {
 
   /* ✏️ #4 — FLOATING PHOTOS BESIDE THE LETTER (first half = left, second half = right)
      Default is 10. You can add or remove photos; the layout adjusts itself. */
-  LETTER_PHOTOS: ["Angas niDol.jpeg", "Cute dinn.jpeg", "Cute mann.jpeg", "Dayum.jpeg", "First pic.jpeg", "Mehehe.jpeg", "Pookie.jpeg", "Pretty.jpeg", "Silleh.jpeg", "so finee.jpeg"],
+  LETTER_PHOTOS: ["Angas niDol.jpeg", "Cute dinn.jpeg", "Cute mann.jpeg", "Dayum.jpeg", "First pic.jpeg", "Mehehe.jpeg", "Pookie.jpeg", "Pretty.jpeg", "Silleh.jpeg", "So finee.jpeg"],
 
   /* ✏️ #5 — "Discover thingz" BOARD */
   BOARD_PHOTOS_TITLE: "My favorite pictures of you.",

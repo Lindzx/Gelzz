@@ -49,11 +49,11 @@ const CONFIG = {
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
-    { img: "Habang Buhay.jpg", audio: "", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
-    { img: "About you.jpg", audio: "", desc: "About You - 1975\nWhy this song reminds me of you" },
-    { img: "Tek it.jpg", audio: "Cafuné - Tek It (I Watch The Moon) [Official Video]", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
-    { img: "Heaven sent.jpg", audio: "", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
-    { img: "Faded off.jpg", audio: "", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
-    { img: "Save your tears.jpg", audio: "", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
+    { img: "Habang Buhay.jpg", audio: "Zack Tabudlo - Habang Buhay.mp3", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
+    { img: "About you.jpg", audio: "The 1975 - About You (Official).mp3", desc: "About You - 1975\nWhy this song reminds me of you" },
+    { img: "Tek it.jpg", audio: "Cafuné - Tek It (I Watch The Moon) [Official Video].mp3", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
+    { img: "Heaven sent.jpg", audio: "heaven sent (slowed + reverb).mp3", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
+    { img: "Faded off.jpg", audio: "Hev Abi - FADED OFF feat. MANILA GREY.mp3", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
+    { img: "Save your tears.jpg", audio: "The Weeknd - Save Your Tears (Official Music Video).mp3", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
   ]
 };

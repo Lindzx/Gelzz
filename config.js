@@ -44,7 +44,7 @@ const CONFIG = {
      { img: "Cute Smile.jpeg", desc: "Photo title/nLolz."},
      { img: "Silleh smile.jpeg", desc: "Photo title/nLolz."},
      { img: "Pretty smile.jpeg", desc: "Photo title/nLolz."},
-     { img: "Shexy.jpeg"], desc: "Photo Title/nLolz."} 
+     { img: "Shexy.jpeg", desc: "Photo Title/nLolz."} 
 ], // 6 photos
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",

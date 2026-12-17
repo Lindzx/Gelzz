@@ -49,7 +49,7 @@ const CONFIG = {
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
-    { img: "Heaven sent.jpg", audio: "", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
+    { img: "Habang Buhay.jpg", audio: "", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
     { img: "About you.jpg", audio: "", desc: "About You - 1975\nWhy this song reminds me of you" },
     { img: "Tek it.jpg", audio: "", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
     { img: "Heaven sent.jpg", audio: "", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },

@@ -39,21 +39,21 @@ const CONFIG = {
   /* ✏️ #5 — "Discover thingz" BOARD */
   BOARD_PHOTOS_TITLE: "My favorite pictures of you.",
   BOARD_PHOTOS: [
-     { img: "Mwuahh.jpeg", desc: "Photo title/nLolz."}, 
-     { img: "Proud me honey.jpeg", desc: "Photo title/nLolz."},
-     { img: "Cute Smile.jpeg", desc: "Photo title/nLolz."},
+     { img: "Mwuahh.jpeg", desc: "Kissu-kissu."}, 
+     { img: "Proud me honey.jpeg", desc: "GALING NG HONEY KOO."},
+     { img: "Cute Smile.jpeg", desc: "."},
      { img: "Silleh smile.jpeg", desc: "Photo title/nLolz."},
-     { img: "Pretty smile.jpeg", desc: "Photo title/nLolz."},
+     { img: "Pretty smile.jpeg", desc: "So beautiful."},
      { img: "Shexy.jpeg", desc: "Photo Title/nLolz."} 
 ], // 6 photos
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
-    { img: "Habang Buhay.jpg", audio: "Zack Tabudlo - Habang Buhay.mp3", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
-    { img: "About you.jpg", audio: "The 1975 - About You (Official).mp3", desc: "About You - 1975\nWhy this song reminds me of you" },
-    { img: "Tek it.jpg", audio: "Cafuné - Tek It (I Watch The Moon) [Official Video].mp3", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
-    { img: "Heaven sent.jpg", audio: "heaven sent (slowed + reverb).mp3", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
-    { img: "Faded off.jpg", audio: "Hev Abi - FADED OFF feat. MANILA GREY.mp3", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
-    { img: "Save your tears.jpg", audio: "The Weeknd - Save Your Tears (Official Music Video).mp3", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
+    { img: "Habang Buhay.jpg", audio: "Zack Tabudlo - Habang Buhay.mp3", desc: "Habang Buhay - Zack Tabudlo\nMy first fav Pilipino love song." },
+    { img: "About you.jpg", audio: "The 1975 - About You (Official).mp3", desc: "About You - 1975\nI didn't liked it at first. Now, I like it." },
+    { img: "Tek it.jpg", audio: "Cafuné - Tek It (I Watch The Moon) [Official Video].mp3", desc: "I watch the moon - Cafune\nBest song in pandemic days." },
+    { img: "Heaven sent.jpg", audio: "heaven sent (slowed + reverb).mp3", desc: "Heaven Sent - tevomxntana\nVery catchy" },
+    { img: "Faded off.jpg", audio: "Hev Abi - FADED OFF feat. MANILA GREY.mp3", desc: "FADED OFF - Hev Abi\nI explored his album and liked this one" },
+    { img: "Save your tears.jpg", audio: "The Weeknd - Save Your Tears (Official Music Video).mp3", desc: "Save your tears - Weeknd\nOne of my grandpa's music when travelling with him." }
   ]
 };

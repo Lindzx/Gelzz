@@ -29,7 +29,7 @@ const CONFIG = {
     B:  "Yeheyyy!!! You got it honey!😙❤️👏😍.",
     C:  "Aww, it's okay. You tried honey😙❤️.",
     D:  "Sige po boss🗿😝.",
-    NO: "Aww, it's okay. I'll remind you that it's our 13th monthsarry!!!🥳🥰."
+    NO: "Aww, it's okay. I'll remind you that it's our 13th monthsarry!!!🥳🥰❤️."
   },
 
   /* ✏️ #4 — FLOATING PHOTOS BESIDE THE LETTER (first half = left, second half = right)
@@ -39,12 +39,12 @@ const CONFIG = {
   /* ✏️ #5 — "Discover thingz" BOARD */
   BOARD_PHOTOS_TITLE: "My favorite pictures of you.",
   BOARD_PHOTOS: [
-     { img: "Mwuahh.jpeg", desc: "Kissu-kissu."}, 
-     { img: "Proud me honey.jpeg", desc: "GALING NG HONEY KOO."},
-     { img: "Cute Smile.jpeg", desc: "."},
-     { img: "Silleh smile.jpeg", desc: "Photo title/nLolz."},
-     { img: "Pretty smile.jpeg", desc: "So beautiful."},
-     { img: "Shexy.jpeg", desc: "Photo Title/nLolz."} 
+     { img: "Mwuahh.jpeg", desc: "Kissu-kissu💋💋💋."}, 
+     { img: "Proud me honey.jpeg", desc: "GALING NG HONEY KOO🥳🥰."},
+     { img: "Cute Smile.jpeg", desc: "😍😍😍"},
+     { img: "Silleh smile.jpeg", desc: "😝😝😝"},
+     { img: "Pretty smile.jpeg", desc: "So beautiful🥹❤️."},
+     { img: "Shexy.jpeg", desc: "Dayum honey🗿."} 
 ], // 6 photos
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",

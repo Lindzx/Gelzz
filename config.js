@@ -38,15 +38,22 @@ const CONFIG = {
 
   /* ✏️ #5 — "Discover thingz" BOARD */
   BOARD_PHOTOS_TITLE: "My favorite pictures of you.",
-  BOARD_PHOTOS: ["Mwuahh.jpeg", "Proud me honey.jpeg", "Cute Smile.jpeg", "Silleh smile.jpeg", "Pretty smile.jpeg", "Shexy.jpeg"],          // 6 photos
+  BOARD_PHOTOS: [
+     { img: "Mwuahh.jpeg", desc: "Photo title/nLolz."}, 
+     { img: "Proud me honey.jpeg", desc: "Photo title/nLolz."},
+     { img: "Cute Smile.jpeg", desc: "Photo title/nLolz."},
+     { img: "Silleh smile.jpeg", desc: "Photo title/nLolz."},
+     { img: "Pretty smile.jpeg", desc: "Photo title/nLolz."},
+     { img: "Shexy.jpeg"], desc: "Photo Title/nLolz."} 
+], // 6 photos
 
   BOARD_MUSIC_TITLE: "My favorite musics🎧.",
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
-    { img: "Heaven sent.jpg", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
-    { img: "About you.jpg", desc: "About You - 1975\nWhy this song reminds me of you" },
-    { img: "Tek it.jpg", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
-    { img: "Heaven sent.jpg", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
-    { img: "Faded off.jpg", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
-    { img: "Save your tears.jpg", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
+    { img: "Heaven sent.jpg", audio: "", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
+    { img: "About you.jpg", audio: "", desc: "About You - 1975\nWhy this song reminds me of you" },
+    { img: "Tek it.jpg", audio: "", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
+    { img: "Heaven sent.jpg", audio: "", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
+    { img: "Faded off.jpg", audio: "", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
+    { img: "Save your tears.jpg", audio: "", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
   ]
 };

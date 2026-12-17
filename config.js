@@ -10,17 +10,17 @@
 const CONFIG = {
 
   /* ✏️ #1 — LINKS & TRACKING */
-  VOICE_URL:  "https://drive.google.com/PASTE-YOUR-VOICE-RECORDING-LINK", // Google Drive link of your voice recording
-  TRACK_URL:  "",       // Google Apps Script web app URL (empty = only saves on this device)
+  VOICE_URL:  "https://drive.google.com/drive/folders/1Rg7LL2_TWJtxgY_x0yn6rctRrihzwepS?usp=drive_link", // Google Drive link of your voice recording
+  TRACK_URL:  "https://drive.google.com/drive/folders/1Rg7LL2_TWJtxgY_x0yn6rctRrihzwepS?usp=drive_link",       // Google Apps Script web app URL (empty = only saves on this device)
   ADMIN_CODE: "1313",   // secret code to reveal the hidden visitor counter (bottom-right corner)
 
   /* ✏️ #2 — PHOTO AFTER THE QUIZ ANSWER (one per answer) */
   RESULT_PHOTOS: {
-    A:  "",   // picked A (birthday)
-    B:  "",   // picked B (13th month)
-    C:  "",   // picked C (Christmas)
-    D:  "",   // picked D (Basta alam ko)
-    NO: ""    // answered "No" to the first question
+    A:  "Opa para sayo.jpg",   // picked A (birthday)
+    B:  "For you.png",   // picked B (13th month)
+    C:  "Heart Pose.jpg",   // picked C (Christmas)
+    D:  "Double okay.jpg",   // picked D (Basta alam ko)
+    NO: "Double okay.jpg"    // answered "No" to the first question
   },
 
   /* ✏️ #3 — QUIZ MESSAGES */
@@ -51,7 +51,7 @@ const CONFIG = {
   BOARD_MUSIC: [                                    // 6 songs: img = cover photo, desc = description
     { img: "Habang Buhay.jpg", audio: "", desc: "Habang Buhay - Zack Tabudlo\nWhy this song reminds me of you" },
     { img: "About you.jpg", audio: "", desc: "About You - 1975\nWhy this song reminds me of you" },
-    { img: "Tek it.jpg", audio: "", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
+    { img: "Tek it.jpg", audio: "Cafuné - Tek It (I Watch The Moon) [Official Video]", desc: "I watch the moon - Cafune\nWhy this song reminds me of you" },
     { img: "Heaven sent.jpg", audio: "", desc: "Heaven Sent - tevomxntana\nWhy this song reminds me of you" },
     { img: "Faded off.jpg", audio: "", desc: "FADED OFF - Hev Abi\nWhy this song reminds me of you" },
     { img: "Save your tears.jpg", audio: "", desc: "Save your tears - Weeknd\nWhy this song reminds me of you" }
